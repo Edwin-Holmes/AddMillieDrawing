@@ -3,9 +3,9 @@
 
     retVal = wrappedMethod();
 
-    if (FactsQuerySum('MDMod_GaveDrawing') > 0) {
+    if (FactsQuerySum("MDMod_GaveDrawing") > 0) {
         thePlayer.inv.AddAnItem('mq1058_drawing');
-        FactsAdd('MDMod_GaveDrawing', 1);
+        FactsAdd("MDMod_GaveDrawing", 1);
     }
     
     return retVal;
